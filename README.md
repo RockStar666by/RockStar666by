@@ -3,10 +3,6 @@
 - My portfolio: [Link](https://bit.ly/3zzq5hD)
 - E-commerce project: [Link](https://bit.ly/3cvG8Un)
 
-<img src="https://www.codewars.com/users/RockStar666/badges/large">
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RockStar666by&layout=compact)](https://github.com/RockStar666by)
-
 <!--
 **RockStar666by/RockStar666by** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
