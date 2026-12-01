@@ -1,8 +1,5 @@
 ### Hi there, I'm Artsiom 👋
 
-- My portfolio: [Link](https://bit.ly/3zzq5hD)
-- E-commerce project: [Link](https://bit.ly/3cvG8Un)
-
 <!--
 **RockStar666by/RockStar666by** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
